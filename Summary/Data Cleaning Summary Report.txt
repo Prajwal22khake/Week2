@@ -1,17 +1,10 @@
 Data Cleaning Summary Report
 Project: Online Retail Data Analysis
-
 1. Dataset Inspection: Checked rows, columns, missing values and data types.
-
 2. Missing Values:
 - Removed 1,454 rows with missing Description.
-- Replaced missing CustomerID with "Unknown".
 3. Column Standardization: Converted column names into lowercase and removed unnecessary spaces.
-
 4. Data Type Correction: Converted InvoiceDate to datetime and checked Quantity and UnitPrice numeric types.
-
 5. Outlier Detection: Used Box Plot and IQR methods to identify potential outliers in Quantity and UnitPrice.
-
 6. Dataset Export: Saved the cleaned dataset as cleaned_retail_data.csv.
-
-Conclusion: The dataset was cleaned and prepared for further sales analysis, KPI calculations and visualization.
+Conclusion: The dataset was cleaned and prepared for further sales analysis, KPI calculations and visualization
