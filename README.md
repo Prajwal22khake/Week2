@@ -78,7 +78,7 @@ important columns:
 **Revenue Calculation:**
 
 ``` python
-df["Revenue"] = df["Quantity"] * df["UnitPrice"]
+cleaned_df["Revenue"] = cleaned_df["Quantity"] * cleaned_df["UnitPrice"]
 ```
 
 ### 4. Exploratory Data Analysis (EDA)
