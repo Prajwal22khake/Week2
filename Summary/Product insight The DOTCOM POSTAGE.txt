@@ -1,9 +1,3 @@
 Product insight: The DOTCOM POSTAGE generated the highest revenue, indicating its importance to overall business sales.
-
-
-
 Country insight: The United State contributed the highest revenue, suggesting a strong customer base in that market.
-
-
-
 Time trend insight: Revenue increased/decreased from 2011-08 to 201-12, which may indicate seasonal demand or changes in customer purchasing activity.
