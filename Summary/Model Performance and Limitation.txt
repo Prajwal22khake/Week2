@@ -1,0 +1,11 @@
+Model Performance
+- Developed Linear Regression and Random Forest models to predict sales.
+- Evaluated models using MAE, RMSE, and R² score.
+- Compared both models to identify the better-performing model.
+Model Limitations
+- Prediction accuracy depends on data quality.
+- Missing or limited features may affect results.
+- Changing sales trends can reduce accuracy.
+- Models cannot predict sales with 100% accuracy.
+Conclusion
+The models help estimate future sales and support better business decisions.
